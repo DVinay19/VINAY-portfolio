@@ -1,4 +1,4 @@
- #  Vinay Kumar — Personal Developer Portfolio
+  #  Vinay Kumar — Personal Developer Portfolio
 
 <p align="center">
   <strong>Building Digital Experiences. Exploring Technology. Solving Real-World Problems.</strong>
